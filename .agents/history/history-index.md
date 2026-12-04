@@ -10,5 +10,6 @@ updated: 2026-12-04
 
 ## 2026
 
+- 2026-12-04: [[2026-12-04-release-0-0-0|Release 0.0.0]]
 - 2026-12-04: [[2026-12-04-update-agent-docs|Update Agent Docs]]
 - 2026-12-04: [[2026-12-04-repository-baseline|Repository Baseline]]

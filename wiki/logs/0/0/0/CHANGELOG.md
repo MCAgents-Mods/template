@@ -159,11 +159,17 @@ renames the directory to the new repository's name with the rest.
 What a reader has to do: in a copy, gate any server command the mod adds this way, or prefer
 a hologram, which needs no permission.
 
-- Planned on 2026-12-03, with core 0.15.1 and chat 0.15.2: rebuilding `AGENTS.md` and
-  `.agents/` to the owner's agent-docs layout (`AGENTS.md` as a short index; domain docs,
-  `skills/`, `state/`, `history/` and `decisions/` under `.agents/`), with `PROMPT.md`
-  resetting the state and history for a new mod. No task record is written, because the
-  template keeps no `.agents/memory/`. This entry is rewritten when the work lands.
+- 2026-12-04, with core 0.15.1 and chat 0.15.2: `AGENTS.md` and `.agents/` follow the
+  owner's agent-docs layout. `AGENTS.md` is a short index; `.agents/` holds domain docs,
+  `skills/`, `state/`, `history/` and `decisions/`, and the old `index/`, `rules/` and
+  `wiki/` folders are gone. The starter-only rules moved to
+  `.agents/starter/starter-repository.md`, and `PROMPT.md` deletes them and resets the state
+  and history in a copy. No task record is written, because the template keeps no
+  `.agents/memory/`.
+
+  What a reader has to do: nothing in this repository. A mod copied before this change can
+  keep its old layout, or copy `.agents/` from here and run the steps of `PROMPT.md` that
+  name it.
 
 ## Fixed
 

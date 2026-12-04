@@ -34,4 +34,4 @@ updated: 2026-12-04
 
 ## Last Change
 
-- [[2026-12-04-update-agent-docs|2026-12-04 Update Agent Docs]]
+- [[2026-12-04-release-0-0-0|2026-12-04 Release 0.0.0]]

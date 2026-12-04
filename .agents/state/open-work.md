@@ -10,7 +10,7 @@ updated: 2026-12-04
 
 ## In Progress
 
-- [ ] Record the agent docs restructure in the 0.0.0 changelog on `release/0.0.0`: evidence `wiki/logs/0/0/0/CHANGELOG.md` (Planned entry).
+- None.
 
 ## Planned
 

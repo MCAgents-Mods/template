@@ -159,6 +159,12 @@ renames the directory to the new repository's name with the rest.
 What a reader has to do: in a copy, gate any server command the mod adds this way, or prefer
 a hologram, which needs no permission.
 
+- Planned on 2026-12-03, with core 0.15.1 and chat 0.15.2: rebuilding `AGENTS.md` and
+  `.agents/` to the owner's agent-docs layout (`AGENTS.md` as a short index; domain docs,
+  `skills/`, `state/`, `history/` and `decisions/` under `.agents/`), with `PROMPT.md`
+  resetting the state and history for a new mod. No task record is written, because the
+  template keeps no `.agents/memory/`. This entry is rewritten when the work lands.
+
 ## Fixed
 
 - The Forge jar carries `pack.mcmeta`, described as `MCAgentsTemplate resources`, which

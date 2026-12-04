@@ -9,7 +9,7 @@ Its last step deletes this file. After that, `AGENTS.md` is the only entry point
 Run `git remote get-url origin`. If it ends in `MCAgents-Mods/template` or
 `MCAgents-Mods/template.git`, **you are in the template repository itself: stop reading this
 file, do not rename anything, and continue with `AGENTS.md`.** The template keeps its
-placeholder names; `.agents/rules/template.md` applies to it.
+placeholder names; `.agents/starter/starter-repository.md` applies to it.
 
 Otherwise, carry on.
 
@@ -61,7 +61,6 @@ breaks a longer one.
 * `.github/workflows/release.yml`. It names no placeholder either, and it releases nothing
   while the version is `0.0.0`. After each Publish run it attaches the mod's jars, one per
   loader, to the new tag's GitHub release.
-* `{shared}/git/pull-request-template.md` in `AGENTS.md`: it names a shared file, not this mod.
 
 ## 3. Do it
 
@@ -70,10 +69,10 @@ the owner and wait for a yes before writing anything. A split that works:
 
 | # | Branch | Does |
 |---|---|---|
-| 1 | `chore/setup-plan` | Deletes `.agents/rules/template.md`, its row in `.agents/index/agents-index.md` and its trigger row in `AGENTS.md` — the rule that forbids memory goes first — then writes the task record `.agents/memory/tasks/setup.md` and `.agents/index/memory-index.md`, and lists the memory index in `.agents/index/root-index.md`. |
+| 1 | `plan/setup` | Deletes `.agents/starter/` and `.agents/decisions/0003-starter-stays-unversioned.md`, and every line that links either (`git grep -n -e starter-repository -e 0003-starter -- AGENTS.md .agents`) — the rule that forbids memory goes first — then writes the task record `.agents/memory/tasks/setup.md` and `.agents/memory/tasks/tasks-overview.md`, and links the overview under State and History in `AGENTS.md`. |
 | 2 | `refactor/mod-names` | Steps 2 and 3 below: every replacement, the moved directories, a green build. |
 | 3 | `docs/mod-description` | Rewrites `README.md` and the opening paragraph of `AGENTS.md` (the sentence starting "What the mod does") for this mod. |
-| 4 | `release/0.0.0` | Deletes the template's `wiki/logs/0/0/0/CHANGELOG.md` and writes the mod's own; deletes this file and the "Read `PROMPT.md` first" section of `AGENTS.md`; closes the record. |
+| 4 | `release/0.0.0` | Deletes the template's `wiki/logs/0/0/0/CHANGELOG.md` and writes the mod's own; resets `.agents/state/` and `.agents/history/` (step 5); deletes this file and the "Read PROMPT.md First" section of `AGENTS.md`; closes the record. |
 
 The replacements, from the repository root, with `perl` because it behaves the same on
 Linux and macOS. Set the four names first:
@@ -119,7 +118,8 @@ At the end of the rename branch, both must hold:
 # 1. No placeholder is left outside the four files the later tasks rewrite or delete.
 #    gradlew is Gradle's own script, which says it was generated from a template.
 git grep -n -i template -- . ':!gradlew' ':!PROMPT.md' ':!README.md' ':!wiki/logs/' \
-  ':!.agents/index/logs-index.md' | grep -v 'pull-request-template'
+  ':!.agents/documentation/release-logs.md' ':!.agents/state/' ':!.agents/history/' \
+  | grep -v 'pull-request-template'
 
 # 2. The mod builds under its new names, with core checked out beside it.
 ./gradlew build
@@ -136,11 +136,16 @@ and `MCAgents{Pascal}Forge-0.0.0+{minecraft}.jar` for the `minecraft` version in
 In the release task, delete:
 
 * this file, `PROMPT.md`;
-* the "Read `PROMPT.md` first" section at the top of `AGENTS.md`, down to and including the
+* the "Read PROMPT.md First" section of `AGENTS.md`, down to and including the
   `---` line under it;
 * the template's changelog, `wiki/logs/0/0/0/CHANGELOG.md`, replaced by the mod's own for
-  `0.0.0`, with its row in `.agents/index/logs-index.md` rewritten to match;
-* the `PROMPT.md` line in `.agents/wiki/context/repository-map.md`.
+  `0.0.0`, with its row in `.agents/documentation/release-logs.md` rewritten to match;
+* the `PROMPT.md` row in the Repository Map of `AGENTS.md`;
+* every file under `.agents/history/` except `history-index.md`, replaced by one entry
+  `.agents/history/{YYYY}/{MM}/{YYYY-MM-DD}-create-mod.md` saying the mod was created from the
+  template, with `history-index.md` listing only it;
+* the template's facts in `.agents/state/`: rewrite `project-status.md`, `open-work.md` and
+  `known-issues.md` for the new mod, and link the new history entry as its Last Change.
 
 After that, `git grep -n -i template -- . ':!gradlew' | grep -v pull-request-template` prints
 nothing, and the new mod follows `AGENTS.md` like any other MCAgents repository.

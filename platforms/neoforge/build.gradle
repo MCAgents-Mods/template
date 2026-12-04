@@ -2,7 +2,7 @@
 // everything platforms/shared and the modules below it carry.
 //
 // This is the only module that may reference NeoForge types. Start-up lives in
-// platforms/shared, the logic in common/ — see .agents/rules/repository.md.
+// platforms/shared, the logic in common/ — see .agents/architecture/module-layout.md.
 
 plugins {
     id 'net.neoforged.moddev'

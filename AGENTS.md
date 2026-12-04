@@ -48,7 +48,7 @@ If `PROMPT.md` exists at the repository root, read it before anything else in th
 
 ## External Integrations
 
-- MCAgents core: `core-api` and `core-common` (`compileOnlyApi`), from a `../core` checkout or GitHub Packages; the `mcagents_core` mod at runtime: [Gradle Build](.agents/build/gradle-build.md).
+- MCAgents core: `core-api` and `core-common` (`compileOnlyApi`), from a `../core` checkout or GitHub Packages; the `mcagents_core` mod at runtime: [Gradle Build](.agents/gradle/gradle-build.md).
 - The owner's shared git and workflow conventions, served by the `lxagents-agents-base` MCP server: [Git Workflow](.agents/conventions/git-workflow.md).
 
 ## Documentation
@@ -57,7 +57,7 @@ If `PROMPT.md` exists at the repository root, read it before anything else in th
 - [Mod Files on Disk](.agents/architecture/mod-files.md): `MCAgents/template/` and `TemplatePaths`.
 - [Server Commands](.agents/architecture/server-commands.md): permission levels for commands.
 - [Starter Repository Rules](.agents/starter/starter-repository.md): rules while this is the starter.
-- [Gradle Build](.agents/build/gradle-build.md): toolchain, core resolution, scopes, jar assembly.
+- [Gradle Build](.agents/gradle/gradle-build.md): toolchain, core resolution, scopes, jar assembly.
 - [GitHub Workflows](.agents/ci/github-workflows.md): Publish and Release.
 - [Repository Conventions](.agents/conventions/repository-conventions.md): standing rules.
 - [Git Workflow](.agents/conventions/git-workflow.md): branches, commits, pull requests.
@@ -69,8 +69,8 @@ If `PROMPT.md` exists at the repository root, read it before anything else in th
 - [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md): at the start and end of every task.
 - [Connect the Shared Instruction Server](.agents/skills/agent-docs/connect-shared-instructions.md): when `lxagents-agents-base` is not listed.
 - [Run a Task Chain](.agents/skills/workflow/run-a-task-chain.md): for every multi-step request.
-- [Build and Test](.agents/skills/build/build-and-test.md): before every pull request.
-- [Run a Dev Client](.agents/skills/build/run-dev-client.md): to check a loader starts the mod.
+- [Build and Test](.agents/skills/gradle/build-and-test.md): before every pull request.
+- [Run a Dev Client](.agents/skills/gradle/run-dev-client.md): to check a loader starts the mod.
 - [Release a Version](.agents/skills/release/release-a-version.md): the last task of a chain.
 
 ## State and History

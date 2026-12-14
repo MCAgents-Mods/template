@@ -19,5 +19,5 @@ updated: 2026-12-04
 
 - **Where:** `platforms/{fabric,neoforge,forge}/build.gradle`
 - **Symptom:** `runClient` does not put core in the development game.
-- **Workaround:** Copy core's jar for the same loader into that module's `run/mods/`. See [[run-dev-client]].
+- **Workaround:** Copy core's jar for the same loader into that module's `run/mods/`. See [Run a Dev Client](../skills/run-dev-client/SKILL.md).
 - **Evidence:** `wiki/environments/setup.md`

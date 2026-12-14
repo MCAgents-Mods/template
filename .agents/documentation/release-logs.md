@@ -5,7 +5,7 @@ tags:
   - agents/domain
   - area/documentation
 related:
-  - "[[release-a-version]]"
+  - "[Release a Version](../skills/release-a-version/SKILL.md)"
 source-paths:
   - wiki/logs/
 updated: 2026-12-04

@@ -5,7 +5,7 @@ tags:
   - agents/domain
   - area/build
 related:
-  - "[[build-and-test]]"
+  - "[Build and Test](../skills/build-and-test/SKILL.md)"
   - "[[module-layout]]"
 source-paths:
   - build.gradle
@@ -56,4 +56,4 @@ The build runs on Gradle 9.7.1 through the committed wrapper and compiles for Ja
 
 ## Related
 
-- [[build-and-test|Build and Test]]
+- [Build and Test](../skills/build-and-test/SKILL.md)

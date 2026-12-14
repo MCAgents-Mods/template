@@ -1,17 +1,20 @@
 ---
-name: Run a Dev Client
-description: Start a Minecraft development client with the mod loaded for Fabric, NeoForge or Forge. Use to check by hand that a loader starts the mod.
-tags:
-  - agents/skill
-  - area/build
-related:
-  - "[[build-and-test]]"
-updated: 2026-12-04
+name: run-dev-client
+description: Start a Minecraft development client with the mod loaded for Fabric, NeoForge or Forge. Use to check by hand that a loader starts the mod. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/build
+  updated: "2026-12-14"
+  related:
+    - "[Build and Test](../build-and-test/SKILL.md)"
 ---
 
 # Run a Dev Client
 
 Starts Minecraft with the mod loaded, in the module's ignored `run/` directory.
+
+## When to Use
+
+- To check by hand that a loader starts the mod.
 
 ## Prerequisites
 

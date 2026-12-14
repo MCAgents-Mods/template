@@ -5,7 +5,7 @@ tags:
   - agents/domain
   - area/ci
 related:
-  - "[[release-a-version]]"
+  - "[Release a Version](../skills/release-a-version/SKILL.md)"
 source-paths:
   - .github/workflows/
 updated: 2026-12-04

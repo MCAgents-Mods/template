@@ -1,12 +1,11 @@
 ---
-name: Build and Test
-description: Build the template's three mod jars and run its tests. Use before every pull request and after every change to the build or the placeholder names.
-tags:
-  - agents/skill
-  - area/build
-related:
-  - "[[gradle-build]]"
-updated: 2026-12-04
+name: build-and-test
+description: Build the template's three mod jars and run its tests. Use before every pull request and after every change to the build or the placeholder names. Use it only when AGENTS.md or the owner names it.
+metadata:
+  tags: agents/skill area/build
+  updated: "2026-12-14"
+  related:
+    - "[[gradle-build]]"
 ---
 
 # Build and Test
@@ -40,4 +39,4 @@ Produces `MCAgentsTemplate{Loader}-{version}+{minecraft}.jar` in `platforms/{fab
 
 ## Related
 
-- [[run-dev-client|Run a Dev Client]]
+- [Run a Dev Client](../run-dev-client/SKILL.md)

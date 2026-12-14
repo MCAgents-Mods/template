@@ -30,7 +30,7 @@ Run `git remote get-url origin`. If it ends in `MCAgents-Mods/template`, this fi
 
 ## Task Chains in the Starter
 
-These override [[run-a-task-chain]] and [[release-a-version]] while this repository is the template:
+These override [Run a Task Chain](../skills/run-a-task-chain/SKILL.md) and [Release a Version](../skills/release-a-version/SKILL.md) while this repository is the template:
 
 1. Task 1 on `plan/{slug}` appends a "Planned on {date}" entry to `wiki/logs/0/0/0/CHANGELOG.md` instead of writing a task record.
 2. The final task is on `release/0.0.0`. It rewrites that entry to say what landed, with a "What a reader has to do" line, updates the 0.0.0 row in [[release-logs]], writes the history entry, and commits `chore(release): record {change} in 0.0.0`. `project-version` stays `0.0.0`.
